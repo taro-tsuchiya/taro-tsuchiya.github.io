@@ -1,5 +1,10 @@
 - "section": "Conference Papers"
   "items":
+  - "venue": "ICLR'27"
+    "title": "Holding Agents Accountable with Verifiable Agent Insurance."
+    "authors": ["Hua, C.", "Tsuchiya, T.", "Christin, N.", "Fanti, G."]
+    "links":
+    - {"label": "Paper", "url": "http://arxiv.org/abs/2610.18230"}
   - "venue": "CCS'26"
     "title": "Meme Coin Factories: Uncovering Large-Scale Manipulations on pump.fun."
     "authors": ["Szwajcok, N.*", "Tsuchiya, T.*", "Liu, E.", "Soska, K.", "Payer, M.", "Christin, N."]
@@ -67,9 +72,9 @@
     "links":
     - {"label": "Paper", "url": "https://link.springer.com/article/10.1007/s42521-021-00034-6"}
     - {"label": "Code", "url": "https://github.com/taro-tsuchiya/Profitability-of-Cryptocurrency-Pump-and-Dump-Schemes"}
-- "section": "Preprints"
-  "items":
-  - "title": "Holding Agents Accountable with Verifiable Agent Insurance."
-    "authors": ["Hua, C.", "Tsuchiya, T.", "Christin, N.", "Fanti, G."]
-    "links":
-    - {"label": "Paper", "url": "http://arxiv.org/abs/2610.18230"}
+# - "section": "Preprints"
+#   "items":
+#   - "title": "Holding Agents Accountable with Verifiable Agent Insurance."
+#     "authors": ["Hua, C.", "Tsuchiya, T.", "Christin, N.", "Fanti, G."]
+#     "links":
+#     - {"label": "Paper", "url": "http://arxiv.org/abs/2610.18230"}
