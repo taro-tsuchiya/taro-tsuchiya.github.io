@@ -3,8 +3,9 @@
   - "venue": "ICLR'27"
     "title": "Holding Agents Accountable with Verifiable Agent Insurance."
     "authors": ["Hua, C.", "Tsuchiya, T.", "Christin, N.", "Fanti, G."]
+    "detail": "In Proceedings of International Conference on Learning Representations (ICLR), San Francisco, 2027"
     "links":
-    - {"label": "Paper", "url": "http://arxiv.org/abs/2610.18230"}
+    - {"label": "Paper", "url": "https://arxiv.org/abs/2610.18230"}
   - "venue": "CCS'26"
     "title": "Meme Coin Factories: Uncovering Large-Scale Manipulations on pump.fun."
     "authors": ["Szwajcok, N.*", "Tsuchiya, T.*", "Liu, E.", "Soska, K.", "Payer, M.", "Christin, N."]
@@ -24,7 +25,7 @@
   - "venue": "ICWSM'26"
     "title": "A Large-Scale Study of Telegram Bots."
     "authors": ["Tsuchiya, T.", "Yu, H.", "Marjanov, T.", "Hutchings, A.", "Christin, N.", "Cuevas, A."]
-    "detail": "In Proceedings of the 20th International Conference on Web and Social Media (ICWSM), Los Angeles, May 2026"
+    "detail": "In Proceedings of the 20th International AAAI Conference on Web and Social Media (ICWSM), Los Angeles, May 2026"
     "links":
     - {"label": "Paper", "url": "https://ojs.aaai.org/index.php/ICWSM/article/view/42750"}
     - {"label": "Code", "url": "https://github.com/taro-tsuchiya/TelegramBots"}
@@ -45,14 +46,14 @@
     "links":
     - {"label": "Paper", "url": "https://dl.acm.org/doi/10.1145/3711697"}
     - {"label": "Code", "url": "https://github.com/taro-tsuchiya/BlockchainAmplification"}
-  - "venue": "WWW'24"
+  - "venue": "WWW'24a"
     "title": "Identifying Risky Vendors in Cryptocurrency P2P Marketplaces."
     "authors": ["Tsuchiya, T.", "Cuevas, A.", "Christin, N."]
     "detail": "In Proceedings of the ACM Web Conference, Singapore, May 2024"
     "links":
     - {"label": "Paper", "url": "https://dl.acm.org/doi/10.1145/3589334.3645475"}
     - {"label": "Poster", "url": "/assets/pdf/tsuchiya2024identifying_poster.pdf"}
-  - "venue": "WWW'24"
+  - "venue": "WWW'24b"
     "title": "Blockchain Censorship."
     "authors": ["Wahrstätter, A.", "Ernstberger, J.", "Yaish, A.", "Zhou, L.", "Qin, K.", "Tsuchiya, T.", "Steinhorst, S.", "Svetinovic, D.", "Christin, N.", "Barczentewicz, M.", "Gervais, A."]
     "detail": "In Proceedings of the ACM Web Conference, Singapore, May 2024"
