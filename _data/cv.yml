@@ -18,7 +18,7 @@
       year: Aug 2021 - 
       description:
         - Societal Computing Program at Software and Societal Systems Department (<a href="https://s3d.cmu.edu/">S3D</a>)
-        - Doctoral researcher at <a href="https://www.cylab.cmu.edu/">Cylab</a> (Security and Privacy Institute)
+        - Doctoral researcher at <a href="https://www.cylab.cmu.edu/">CyLab</a> (Security and Privacy Institute)
         - Advisor <a href="https://www.andrew.cmu.edu/user/nicolasc/">Professor Nicolas Christin</a>
         # - title: Courses taken (by the order of recency)
         #   contents:
@@ -42,7 +42,7 @@
   type: time_table
   contents:
     - title: Doctoral Researcher
-      institution: (<a href="https://www.cylab.cmu.edu/">Cylab</a>) Security and Privacy Institute
+      institution: (<a href="https://www.cylab.cmu.edu/">CyLab</a>) Security and Privacy Institute
       year: Aug 2021 -  (ongoing)
     - title: Visiting Student Researcher
       institution: University of Cambridge, Department of Computer Science and Technology (under Professor Alice Hutchings)
@@ -113,13 +113,13 @@
       year: Jun 2025
     - maindescription: Paper Presentation at ACM SIGMETRICS, Stony Brook, USA
       year: Jun 2025
-    - maindescription: Paper Presentation at Cylab Student Seminar, Pittsburgh, USA
+    - maindescription: Paper Presentation at CyLab Student Seminar, Pittsburgh, USA
       year: May 2025
     - maindescription: Invited Talk at University of Sydney, <a href="https://usyd-desci.github.io/seminar.html">DeSci Seminar</a>, Online
       year: Oct 2024
-    - maindescription: Paper Presentation at Cylab Partner's Conference, Pittsburgh, USA
+    - maindescription: Paper Presentation at CyLab Partner's Conference, Pittsburgh, USA
       year: Sep 2024
-    - maindescription: Paper Presentation at Cylab Student Seminar, Pittsburgh, USA
+    - maindescription: Paper Presentation at CyLab Student Seminar, Pittsburgh, USA
       year: Sep 2024
     - maindescription: Paper Presentation at Web Conference (WWW'23), Austin, USA
       year: May 2023
@@ -160,7 +160,7 @@
     - Program Committee for Web Conference (WWW'25, WWW'26)
     - Program Committee for ACM CCS Workshop on Decentralized Finance and Security (DeFi'24, DeFi'25, DeFi'26)
     - Artifact Review for Privacy Enhancing Technologies Symposium (PETS'25)
-    - Organizer for Cylab Student Seminar 2024-Present
+    - Organizer for CyLab Student Seminar 2024-Present
     
 
 - title: Miscellaneous 
